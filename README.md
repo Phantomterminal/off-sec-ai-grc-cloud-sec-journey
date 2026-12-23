@@ -58,7 +58,7 @@ This repository tracks progress through a comprehensive 40-chapter syllabus cove
 
 | Sub-Topic | Status | Date Started | Date Completed | Study Hours | Key Learning | Lab Progress |
 |-----------|--------|--------------|----------------|-------------|--------------|--------------|
-| [ ] CI/CD security basics | [ ] | | | | | |
+| [ ] CI/CD security basics |started| | | | | |
 | [ ] Threat modeling basics | [ ] | | | | | |
 | [ ] Risk assessment methodology | [ ] | | | | | |
 | [ ] Security principles overview | [ ] | | | | | |
