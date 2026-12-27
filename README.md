@@ -85,8 +85,8 @@ This repository tracks progress through the complete, market-aligned 40-chapter 
 
 | Sub-Topic | Planned | Status | Date Started | Date Completed | Study Hours | Key Learning | Lab Progress |
 |-----------|---------|--------|--------------|----------------|-------------|--------------|--------------|
-| Kernel Space vs. User Space Architecture | 2 hrs |Completed| 24 Nov 2026|25 Nov 2026|3 Hours |strace userpace kernalspace|installed and used strace |
-| Hardware Abstraction, System Calls, and Shell Interfaces | 3 hrs |Completed| | | | | |
+| Kernel Space vs. User Space Architecture | 2 hrs |Completed| 24 DEC 2026|25 DEC 2026|3 Hours |strace userpace kernalspace|installed and used strace |
+| Hardware Abstraction, System Calls, and Shell Interfaces | 3 hrs |Completed|25 DEC 2026 |26 DEC 2026|2 Hours |syscall and shell interface | used commands in terminal |
 | Linux Distributions, Package Management Concepts, and Repositories | 2 hrs |started| | | | | |
 
 #### 1.2 Linux File System Hierarchy Standard (10 hrs)
