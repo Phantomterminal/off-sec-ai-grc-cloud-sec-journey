@@ -1,4 +1,4 @@
-# Offensive Security, SOC, AI Red Teaming & AI GRC — 40-Chapter Syllabus Tracker
+#Offensive Security, SOC, AI Red Teaming & AI GRC — 40-Chapter Syllabus Tracker
 
 > **Syllabus:** Complete 40-Chapter Market-Aligned Syllabus (v2.1)  
 > **Total Budget:** 1,404 hours · **Daily Pace:** 4.5 hours (10–14 Day Spiral Sprints) · **Split:** 30% Theory / 70% Hands-On Practice · **Duration:** ~312 study days
