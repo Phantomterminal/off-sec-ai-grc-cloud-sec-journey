@@ -93,7 +93,7 @@ This repository tracks progress through the complete, market-aligned 40-chapter 
 
 | Sub-Topic | Planned | Status | Date Started | Date Completed | Study Hours | Key Learning | Lab Progress |
 |-----------|---------|--------|--------------|----------------|-------------|--------------|--------------|
-| Root Directory and Bootloader Structures | 1.5 hrs |started| | | | | |
+| Root Directory and Bootloader Structures | 1.5 hrs |completed| | | | | |
 | Essential User and System Binary Directories | 1.5 hrs | [ ] | | | | | |
 | System Configuration and Host-Specific Settings Directories | 2 hrs | [ ] | | | | | |
 | Variable Data, System Logs, and Mail Spool Directories | 2 hrs | [ ] | | | | | |
