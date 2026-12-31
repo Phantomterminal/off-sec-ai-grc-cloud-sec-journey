@@ -94,7 +94,7 @@ This repository tracks progress through the complete, market-aligned 40-chapter 
 | Sub-Topic | Planned | Status | Date Started | Date Completed | Study Hours | Key Learning | Lab Progress |
 |-----------|---------|--------|--------------|----------------|-------------|--------------|--------------|
 | Root Directory and Bootloader Structures | 1.5 hrs |completed| 27 DEC 2026| 27 DEC 2026|1 hrs|understanding structure and basics| try hack me lab|
-| Essential User and System Binary Directories | 1.5 hrs | [ ] | | | | | |
+| Essential User and System Binary Directories | 1.5 hrs |started| | | | | |
 | System Configuration and Host-Specific Settings Directories | 2 hrs | [ ] | | | | | |
 | Variable Data, System Logs, and Mail Spool Directories | 2 hrs | [ ] | | | | | |
 | User Home Directories and Temporary Storage Spaces | 1 hr | [ ] | | | | | |
